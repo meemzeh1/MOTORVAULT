@@ -13,3 +13,4 @@ __pycache__/
 *.log
 .vite/
 presentation/*.zip
+presentation/*.mp4

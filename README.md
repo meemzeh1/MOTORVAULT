@@ -2,7 +2,7 @@
 
 Русскоязычная автомобильная галерея с архитектурным шоурумом, интерактивной студией осмотра и каталогом. В экспозиции три предоставленные модели — Mercedes-AMG E 63 S W213, BMW M4 Competition G82 и Ferrari SF90 Stradale.
 
-## Запуск
+## Презентация
 
 [Открыть сайт](https://meemzeh1.github.io/MOTORVAULT/) · [Figma Design](https://www.figma.com/design/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT) · [Прототип для компьютера](https://www.figma.com/proto/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT?node-id=15-24&starting-point-node-id=15-24) · [Мобильный прототип](https://www.figma.com/proto/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT?node-id=47-1077&starting-point-node-id=47-1077)
 
@@ -10,7 +10,9 @@
 
 Для показа на другом компьютере достаточно браузера и ссылки на сайт. Для автономного показа распакуйте архив сборки, выполните в распакованной папке `python -m http.server 8000` и откройте `http://localhost:8000/`. Каталог, изображения и 3D-модели включены в сборку. Это учебная демонстрация. Форма обрабатывается в браузере.
 
-Доступ к облачным прототипам зависит от настроек Figma. [Скачать исходную локальную копию дизайна V2](../../raw/main/presentation/MOTORVAULT.fig). Новые прототипные связи V3 находятся в облачном файле. [Авторы моделей и условия использования](public/licenses/vehicles.txt).
+Доступ к облачным прототипам зависит от настроек Figma. [Скачать исходную локальную копию дизайна V2](https://raw.githubusercontent.com/meemzeh1/MOTORVAULT/main/presentation/MOTORVAULT.fig). Новые прототипные связи V3 находятся в облачном файле. [Авторы моделей и условия использования](public/licenses/vehicles.txt).
+
+## Локальная разработка
 
 Нужны Node.js 20.19+ в ветке 20 или Node.js 22.12+ и npm.
 
@@ -31,6 +33,8 @@ npm run dev
 
 ## Проверка и материалы
 
+- [Релиз и автономная сборка](https://github.com/meemzeh1/MOTORVAULT/releases/tag/v1.0.0)
+- [Проверка опубликованной версии](docs/presentation-qa.md)
 - [Замеры до и после](docs/performance.md)
 - [Снимки интерфейса](docs/screenshots/v2/)
 - [Исходники, оптимизация и замена моделей](docs/asset-integration.md)
