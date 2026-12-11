@@ -75,7 +75,14 @@ export function App() {
     setIds(current => current.includes(id) ? current.filter(item => item !== id) : [...current, id]);
   }
   return <FavoritesContext.Provider value={{ ids, toggle }}>
-    <a className="skip-link" href="#main">К содержанию</a>
+    <a className="skip-link" href="#main" onClick={event => {
+      const main = document.getElementById('main');
+      if (!main) return;
+      event.preventDefault();
+      main.tabIndex = -1;
+      main.focus();
+      main.scrollIntoView();
+    }}>К содержанию</a>
     <Header count={ids.length} />
     <Routes>
       <Route path="/" element={<Showroom />} />

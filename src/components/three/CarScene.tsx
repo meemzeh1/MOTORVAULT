@@ -127,6 +127,20 @@ function AutoQuality({ decline }: { decline: () => void }) {
   return null;
 }
 
+let webGLAvailable: boolean | undefined;
+function hasWebGL() {
+  if (webGLAvailable === undefined) {
+    try {
+      const context = document.createElement('canvas').getContext('webgl2');
+      webGLAvailable = Boolean(context);
+      context?.getExtension('WEBGL_lose_context')?.loseContext();
+    } catch {
+      webGLAvailable = false;
+    }
+  }
+  return webGLAvailable;
+}
+
 export default function CarScene({
   vehicle, inspection = false, view = defaultView, film, status = 'off', quality = 'auto', paint, hotspot, onCloseHotspot, onUnavailable,
 }: Props) {
@@ -138,7 +152,7 @@ export default function CarScene({
   const [dragging, setDragging] = useState(false);
   const [degraded, setDegraded] = useState(false);
   const [inView, setInView] = useState(true);
-  const [graphicsLost, setGraphicsLost] = useState(false);
+  const [graphicsLost, setGraphicsLost] = useState(() => !hasWebGL());
   const preset = quality === 'auto' ? degraded ? 'low' : 'medium' : quality;
   const settings = graphics[preset];
   const marker = inspection && !dragging && status === 'off' && hotspot != null ? vehicle.hotspots[hotspot] : undefined;
@@ -238,7 +252,7 @@ export default function CarScene({
       <SceneBoundary assetId={vehicle.id} fallback={<Still vehicle={vehicle} onUnavailable={onUnavailable} reason="Доступно студийное фото" />}>
         <Suspense fallback={<Loading vehicle={vehicle} />}>
           <Canvas
-            fallback={<Still vehicle={vehicle} onUnavailable={onUnavailable} reason="WebGL недоступен" />}
+            fallback={<Still vehicle={vehicle} reason="WebGL недоступен" />}
             camera={{ position: [6, 2.2, 4], fov: 29, near: .08, far: 53 }}
             dpr={preset === 'high' ? settings.dpr : Math.min(settings.dpr, window.devicePixelRatio || 1)}
             frameloop={inView ? 'demand' : 'never'}

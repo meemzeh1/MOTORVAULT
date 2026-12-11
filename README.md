@@ -4,6 +4,14 @@
 
 ## Запуск
 
+[Открыть сайт](https://meemzeh1.github.io/MOTORVAULT/) · [Figma Design](https://www.figma.com/design/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT) · [Прототип для компьютера](https://www.figma.com/proto/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT?node-id=15-24&starting-point-node-id=15-24) · [Мобильный прототип](https://www.figma.com/proto/pWK9UaagmY2Z0ei5VVYqJA/MOTORVAULT?node-id=47-1077&starting-point-node-id=47-1077)
+
+![Шоурум Mercedes-AMG](docs/screenshots/v2/showroom-1440.jpg)
+
+Для показа на другом компьютере достаточно браузера и ссылки на сайт. Для автономного показа распакуйте архив сборки, выполните в распакованной папке `python -m http.server 8000` и откройте `http://localhost:8000/`. Каталог, изображения и 3D-модели включены в сборку. Это учебная демонстрация. Форма обрабатывается в браузере.
+
+Доступ к облачным прототипам зависит от настроек Figma. [Скачать исходную локальную копию дизайна V2](../../raw/main/presentation/MOTORVAULT.fig). Новые прототипные связи V3 находятся в облачном файле. [Авторы моделей и условия использования](public/licenses/vehicles.txt).
+
 Нужны Node.js 20.19+ в ветке 20 или Node.js 22.12+ и npm.
 
 ```sh
