@@ -1,0 +1,153 @@
+{
+  "showroomIdle": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1920,
+      716
+    ],
+    "contexts": 1,
+    "seconds": 4.01,
+    "frames": 510,
+    "fps": 127.3,
+    "p50Ms": 7,
+    "p95Ms": 8.8,
+    "maxMs": 422.8,
+    "cpuSubmitP95Ms": 7.4,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 319,
+    "triangles": 355721,
+    "textures": 68
+  },
+  "showroomPointer": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1920,
+      716
+    ],
+    "contexts": 1,
+    "seconds": 4.01,
+    "frames": 558,
+    "fps": 139.3,
+    "p50Ms": 6.9,
+    "p95Ms": 10.2,
+    "maxMs": 16.8,
+    "cpuSubmitP95Ms": 7.8,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 319,
+    "triangles": 355721,
+    "textures": 68
+  },
+  "inspectionIdle": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1698,
+      590
+    ],
+    "contexts": 1,
+    "seconds": 4,
+    "frames": 577,
+    "fps": 144.2,
+    "p50Ms": 6.9,
+    "p95Ms": 7.9,
+    "maxMs": 10.5,
+    "cpuSubmitP95Ms": 2.6,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 160,
+    "triangles": 178360,
+    "textures": 63
+  },
+  "inspectionOrbit": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1698,
+      590
+    ],
+    "contexts": 1,
+    "seconds": 4.02,
+    "frames": 189,
+    "fps": 47,
+    "p50Ms": 20.7,
+    "p95Ms": 32.5,
+    "maxMs": 53.1,
+    "cpuSubmitP95Ms": 31.6,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 159,
+    "triangles": 178348,
+    "textures": 63
+  },
+  "zoom": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1698,
+      590
+    ],
+    "contexts": 1,
+    "seconds": 4.03,
+    "frames": 125,
+    "fps": 31,
+    "p50Ms": 31.5,
+    "p95Ms": 35.9,
+    "maxMs": 46.2,
+    "cpuSubmitP95Ms": 32.5,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 159,
+    "triangles": 178348,
+    "textures": 63
+  },
+  "presets": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1698,
+      590
+    ],
+    "contexts": 1,
+    "seconds": 4,
+    "frames": 200,
+    "fps": 50,
+    "p50Ms": 15.7,
+    "p95Ms": 31.5,
+    "maxMs": 43.3,
+    "cpuSubmitP95Ms": 30,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 160,
+    "triangles": 178360,
+    "textures": 63
+  },
+  "cinematic": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frameloop": "always",
+    "pixels": [
+      1698,
+      590
+    ],
+    "contexts": 1,
+    "seconds": 4,
+    "frames": 244,
+    "fps": 61,
+    "p50Ms": 16.2,
+    "p95Ms": 18.3,
+    "maxMs": 25.8,
+    "cpuSubmitP95Ms": 16.8,
+    "meshes": 155,
+    "materials": 91,
+    "calls": 160,
+    "triangles": 178360,
+    "textures": 63
+  },
+  "navigation": {
+    "toCatalogueMs": 333,
+    "remainingCanvases": 0
+  }
+}

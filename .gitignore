@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.tools/
+npm-bootstrap.tgz
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.blend
+*.blend1
+*.log
+.vite/
+presentation/*.zip

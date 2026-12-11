@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "1920, 1440 and 390 viewports; mobile navigation",
+    "All supplied models load; switches work in both directions in one canvas",
+    "Graphics presets change canvas size; paint and contextual hotspot work",
+    "Film plays all 16 seconds; pause, resume, replay and exit return working manual controls",
+    "Catalogue search, price/make filters, sort and persisted favorites",
+    "Demo contact form rejects blank fields, confirms valid data",
+    "About route"
+  ],
+  "errors": []
+}

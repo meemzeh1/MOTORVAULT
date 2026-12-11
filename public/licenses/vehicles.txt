@@ -1,0 +1,10 @@
+MOTORVAULT — учебная некоммерческая демонстрация.
+Mercedes-AMG E 63 S W213: предоставленная модель. Для сайта выполнены экспорт из Blender и оптимизация Meshopt/WebP.
+2025 BMW M4 Competition — Ddiaz Design (https://sketchfab.com/ddiaz-design)
+https://sketchfab.com/3d-models/2025-bmw-m4-competition-f8141ecd755547989c9209784b71ad43
+2020 Ferrari SF90 Stradale — Ddiaz Design (https://sketchfab.com/ddiaz-design)
+https://sketchfab.com/3d-models/2020-ferrari-sf90-stradale-b98147fea0da42d29a2e41a4aba0fc20
+Обе модели и созданные для проекта изображения этих автомобилей — CC BY-NC-SA 4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Исходные GLB BMW и Ferrari скопированы без изменений. Для галереи созданы студийные изображения и настроены освещение, поворот и масштаб.
+Шрифт Manrope: см. Manrope.txt.
